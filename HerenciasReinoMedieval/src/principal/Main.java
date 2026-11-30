@@ -7,7 +7,10 @@ public class Main {
 		
 		Personaje[] personaje = new Personaje[3];
 		
-		//personaje[0] = new Personaje();
+		personaje[0] = new Soldado("Antonio Lobato", 5, 55,"lanza", 0);
+		personaje[1] = new Mago("Antonio Lobato", 5, 55, 10, Ataque.FUEGO);
+		personaje[2] = new Campesino ("Antonio Lobato", 5, 55, "hoz", 20);
+		
 		
 		/*Personaje personaje=new Personaje("Antonio Lobato", 5, 55);
 		personaje.presentarse();	
