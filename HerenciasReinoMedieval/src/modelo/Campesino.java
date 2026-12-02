@@ -1,4 +1,4 @@
-package principal;
+package modelo;
 
 public class Campesino extends Personaje {
 	private String herramienta;
@@ -31,5 +31,10 @@ public class Campesino extends Personaje {
 		System.out.println("cosecha recogida: " + (cosechaRecolectada = 0));
 		cosechaRecolectada = 0;
 		//return cosechaRecolectada;
+	}
+	
+	public void presentarse()
+	{
+		System.out.println("Hola hola, pasa, pasa");
 	}
 }

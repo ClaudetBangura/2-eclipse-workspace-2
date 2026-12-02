@@ -1,10 +1,11 @@
-package principal;
+package modelo;
 
 public class Personaje {
 	
 	private String nombre;
 	private int nivel;
 	private int puntosVida;
+	private static int numeroPersonaje = 0;
 	
 	
 	public Personaje(String nombre, int nivel, int puntosVida)
@@ -13,7 +14,21 @@ public class Personaje {
 		this.nombre = nombre;
 		this.nivel = nivel;
 		this.puntosVida = puntosVida;
+		numeroPersonaje++;
 	}
+	
+	
+
+	public static int getNumeroPersonaje() {
+		return numeroPersonaje;
+	}
+
+
+
+	public static void setNumeroPersonaje(int numeroPersonaje) {
+		Personaje.numeroPersonaje = numeroPersonaje;
+	}
+
 
 
 	public String getNombre() {
@@ -60,6 +75,11 @@ public class Personaje {
 	public void recibirDanio(int cantidad)
 	{
 		setPuntosVida(puntosVida - cantidad);
+	}
+	
+	public void metodoSoloPersonaje()
+	{
+		System.out.println("Este metodo solo lo tiene la clase Personaje");
 	}
 
 }

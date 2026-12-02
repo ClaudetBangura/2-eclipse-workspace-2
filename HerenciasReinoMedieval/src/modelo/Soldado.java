@@ -1,4 +1,4 @@
-package principal;
+package modelo;
 
 public class Soldado extends Personaje {
 
@@ -53,5 +53,10 @@ public class Soldado extends Personaje {
 			System.out.println("Ya no tienes armadura y Se ha restado una vida");			
 		}					
 
+	}
+	
+	public void mejorarArmadura(int cantidad)
+	{
+		System.out.println("Mejorando armadura...");
 	}
 }
