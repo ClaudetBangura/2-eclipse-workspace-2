@@ -5,18 +5,24 @@ public class Alumno {
 	
 	private String nif;
 	private String nombre;
-	private Date fecha;
+	//private LocalDate fechaNacimiento;
 	private Ciclo ciclo;
 	private boolean repetidor = false;
 	
 	
-	public Alumno()
+	public Alumno(String nif, String nombre, Ciclo ciclo, boolean repetidor)
 	{
 		this.nif = nif;
 		this.nombre = nombre;
-		this.fecha = fecha;
+		/*this.fechaNacimiento = fechaNacimiento;*/
 		this.ciclo = ciclo;
 		this.repetidor = repetidor;
+	}
+
+
+	@Override
+	public String toString() {
+		return "Alumno [nif=" + nif + ", nombre=" + nombre + ", ciclo=" + ciclo + ", repetidor=" + repetidor + "]";
 	}
 
 
@@ -37,16 +43,6 @@ public class Alumno {
 
 	public void setNombre(String nombre) {
 		this.nombre = nombre;
-	}
-
-
-	public Date getFecha() {
-		return fecha;
-	}
-
-
-	public void setFecha(Date fecha) {
-		this.fecha = fecha;
 	}
 
 

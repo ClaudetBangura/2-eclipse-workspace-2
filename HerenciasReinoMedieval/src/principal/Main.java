@@ -27,6 +27,7 @@ public class Main {
 		for(int i = 0; i < 4; i++)
 		{
 			personajesAL.add(new Campesino("Campesino-" + i, 5, 55, "hoz", 20));
+			
 		}
 
 		
