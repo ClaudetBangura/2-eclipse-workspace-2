@@ -6,13 +6,13 @@ public class Equipo {
 	
 	private String nombre;
 	private String nombreVideojuego;
-	ArrayList<Jugador> jugadores = new ArrayList<Jugador>();
+	private ArrayList<Jugador> jugadores;
 	
-	public Equipo(String nombre, String nombreVideojuego, ArrayList<Jugador> jugadores) {
+	public Equipo(String nombre, String nombreVideojuego) {
 		super();
 		this.nombre = nombre;
 		this.nombreVideojuego = nombreVideojuego;
-		this.jugadores = jugadores;
+		this.jugadores = new ArrayList<Jugador>();
 	}
 
 	public String getNombre() {
