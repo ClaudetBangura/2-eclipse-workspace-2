@@ -1,5 +1,5 @@
 package modelo;
 
 public enum Cargo {
-	MONITOR,RECEPCIONISTA
+	MONITOR,RECEPCIONISTA 
 }

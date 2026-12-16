@@ -17,7 +17,7 @@ public class Principal {
 		HashMap<String,Cliente> cliente = new HashMap<>();
 		
 		//Cliente cliente1 = new Cliente();
-			
+		//	
 
 	}
 

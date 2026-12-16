@@ -4,7 +4,7 @@ import java.time.LocalDate;
 
 public abstract class Entrenamiento extends Cliente {	
 	
-	private LocalDate fechaEntrenamiento;	
+	private LocalDate fechaEntrenamiento;
 	private String nombreEj;
 	private int repeticiones;
 	

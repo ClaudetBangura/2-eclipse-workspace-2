@@ -6,6 +6,7 @@ public abstract class Persona {
 	private String nombre;
 	
 	
+	
 	public Persona(String dni, String nombre) {
 		super();
 		this.dni = dni;

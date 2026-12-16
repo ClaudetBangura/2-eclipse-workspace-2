@@ -4,7 +4,7 @@ import java.time.LocalDate;
 
 public abstract class Cliente extends Persona {
 
-	private LocalDate fechaDeAlta;
+	private LocalDate fechaDeAlta; 
 	private Entrenamiento entenamiento;
 	
 	public Cliente(String dni, String nombre) {

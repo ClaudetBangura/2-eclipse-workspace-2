@@ -12,7 +12,7 @@ public abstract class Trabajador extends Persona {
 	}
 
 	public Trabajador(String dni, String nombre, String usuario, String contrasena, Cargo cargo) {
-		super(dni, nombre);
+		super(dni, nombre); 
 		this.usuario = usuario;
 		this.contrasena = contrasena;
 		this.cargo = cargo;
