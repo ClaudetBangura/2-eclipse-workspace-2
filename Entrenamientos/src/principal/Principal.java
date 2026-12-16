@@ -16,7 +16,7 @@ public class Principal {
 		// TODO Auto-generated method stub
 		HashMap<String,Cliente> cliente = new HashMap<>();
 		
-		//Cliente cliente1 = new Cliente() ;
+		//Cliente cliente1 = new Cliente();
 			
 
 	}
