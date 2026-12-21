@@ -1,45 +1,59 @@
 package modelo;
 
 import java.time.LocalDate;
+import java.util.HashMap;
+import java.util.Map;
 
-public abstract class Cliente extends Persona {
+public class Cliente extends Persona {
+    private LocalDate fechaAlta;
+    private HashMap<String, Entrenamiento> entrenamientos;
+    private int contadorWod;
 
-	private LocalDate fechaDeAlta; 
-	private Entrenamiento entenamiento;
-	
-	public Cliente(String dni, String nombre) {
-		super(dni, nombre);
-		// TODO Auto-generated constructor stub
-	}
+    public Cliente(String dni, String nombre, LocalDate fechaAlta) {
+        super(dni, nombre);
+        this.fechaAlta = fechaAlta;
+        this.entrenamientos = new HashMap<>();
+        this.contadorWod = 100;
+    }
 
-	public Cliente(String dni, String nombre, LocalDate fechaDeAlta, Entrenamiento entenamiento) {
-		super(dni, nombre);
-		this.fechaDeAlta = fechaDeAlta;
-		this.entenamiento = entenamiento;
-	}
+    public void anadirEntrenamiento(Entrenamiento entrenamiento) {
+        String codigo = "WOD-" + contadorWod;
+        entrenamientos.put(codigo, entrenamiento);
+        contadorWod++;
+    }
 
-	public LocalDate getFechaDeAlta() {
-		return fechaDeAlta;
-	}
+    public LocalDate getFechaAlta() {
+        return fechaAlta;
+    }
 
-	public void setFechaDeAlta(LocalDate fechaDeAlta) {
-		this.fechaDeAlta = fechaDeAlta;
-	}
+    public void setFechaAlta(LocalDate fechaAlta) {
+        this.fechaAlta = fechaAlta;
+    }
 
-	public Entrenamiento getEntenamiento() {
-		return entenamiento;
-	}
+    public Map<String, Entrenamiento> getEntrenamientos() {
+        return entrenamientos;
+    }
 
-	public void setEntenamiento(Entrenamiento entenamiento) {
-		this.entenamiento = entenamiento;
-	}
-
-	@Override
-	public String toString() {
-		return "Cliente [fechaDeAlta=" + fechaDeAlta + ", entenamiento=" + entenamiento + "]";
-	}
-
-	@Override
-	public abstract void visualizar();
-	
+    @Override
+    public void visualizar() {
+        System.out.println("=== CLIENTE ===");
+        System.out.println("DNI: " + getDni());
+        System.out.println("Nombre: " + getNombre());
+        System.out.println("Fecha de alta: " + fechaAlta);
+        System.out.println("Entrenamientos realizados:");
+        
+        if (entrenamientos.isEmpty()) 
+        {
+            System.out.println("  Sin entrenamientos registrados.");
+        } 
+        
+        
+        else 
+        {
+            for (Map.Entry<String, Entrenamiento> entrada : entrenamientos.entrySet()) 
+            {
+                System.out.println("  [" + entrada.getKey() + "] -> " + entrada.getValue());
+            }
+        }
+    }
 }
